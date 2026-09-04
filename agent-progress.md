@@ -26,7 +26,7 @@
 ### 环境信息
 - 工作目录: D:\EatSmart
 - GitHub: https://github.com/king157419/EatSmart
-- DeepSeek API Key: sk-f01c33102ce44dccb4601f7217040db1（待写入 .env）
+- DeepSeek API Key: sk-<已从仓库移除，请到 DeepSeek 后台作废并重新生成>（待写入 .env）
 - 前端: Next.js 16.1.6, localhost:3000
 - 后端: FastAPI, 尚未启动
 - Python: 待确认版本
